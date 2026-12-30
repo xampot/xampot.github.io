@@ -1,4 +1,4 @@
-﻿:root {
+:root {
   --bg: #0d1117;
   --bg-alt: #161b22;
   --card: #1c2330;
@@ -217,7 +217,7 @@ a:hover { text-decoration: underline; }
   font-size: 0.92rem; color: var(--muted); padding-left: 16px; position: relative;
 }
 .skills li::before {
-  content: "â–¸"; position: absolute; left: 0; color: var(--accent);
+  content: "\25B8"; position: absolute; left: 0; color: var(--accent);
 }
 .edu { color: var(--muted); font-size: 0.95rem; }
 .edu strong { color: var(--text); }
@@ -257,7 +257,7 @@ a:hover { text-decoration: underline; }
   font-size: 0.88rem; color: var(--muted);
 }
 
-/* Motion â€” scroll reveals (only when JS is on) */
+/* Motion - scroll reveals (only when JS is on) */
 .js .section-title,
 .js .section-lead,
 .js .card,
