@@ -1,4 +1,4 @@
-# Online Portfolio — Edsel Rey C. Tampos
+# Online Portfolio — Edsel Rey Tampos
 
 Static HTML/CSS/JS portfolio, ready for GitHub Pages.
 

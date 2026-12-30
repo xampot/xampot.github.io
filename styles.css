@@ -116,6 +116,14 @@ a:hover { text-decoration: underline; }
 }
 .section-lead { color: var(--muted); max-width: 680px; margin-bottom: 40px; font-size: 1.05rem; }
 
+/* Section head with actions */
+.section-head {
+  display: flex; align-items: center; justify-content: space-between;
+  gap: 16px; flex-wrap: wrap; margin-bottom: 12px;
+}
+.section-head .section-title { margin-bottom: 0; }
+.cv-actions { display: flex; gap: 12px; flex-wrap: wrap; }
+
 /* Cards */
 .cards {
   display: grid; gap: 20px;
